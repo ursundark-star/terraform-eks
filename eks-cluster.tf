@@ -1,11 +1,11 @@
 module "eks" {
-  source          = "terraform-aws-modules/eks/aws"
-  version         = "20.8.4"
-  cluster_name    = local.cluster_name
-  cluster_version = var.kubernetes_version
+  source                          = "terraform-aws-modules/eks/aws"
+  version                         = "20.8.4"
+  cluster_name                    = local.cluster_name
+  cluster_version                 = var.kubernetes_version
   cluster_endpoint_public_access  = true
   cluster_endpoint_private_access = true
-  subnet_ids      = module.vpc.private_subnets
+  subnet_ids                      = module.vpc.private_subnets
 
   enable_irsa = true
 
