@@ -30,6 +30,6 @@ Clone the repository and Run `terraform init`. This will intialize the terraform
 Run `terraform plan` to see the configuration it creates when executed.
 
 ### Finally, Apply terraform configuation to create EKS cluster with VPC 
-### Testing GitHub Actions Apply 
+### Testing GitHub Actions 
 
 `terraform apply`
